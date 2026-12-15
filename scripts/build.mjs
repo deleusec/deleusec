@@ -21,8 +21,7 @@ const font = fontkit.openSync(join(root, 'scripts/fonts/Archivo.ttf'));
 // ---------------------------------------------------------------------------
 
 const NOM = ['Corentin', 'Deleuse'];
-const SOUS_TITRE = ['Développeur React / TypeScript', 'avec une expérience full-stack'];
-const SOUS_TITRE_COURT = 'React / TypeScript et full-stack'; // sur petit écran
+const SOUS_TITRE = 'Développeur full-stack';
 
 const DEPART = 2019.67; // septembre 2019, l'entrée à l'IUT
 // Aujourd'hui avance tout seul : il suffit de régénérer le dessin.
@@ -272,7 +271,7 @@ function dessin(theme) {
   ).join('');
 
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img" aria-labelledby="t d">
-<title id="t">Corentin Deleuse, développeur React / TypeScript avec une expérience full-stack</title>
+<title id="t">Corentin Deleuse, développeur full-stack</title>
 <desc id="d">Mon parcours de 2019 à aujourd'hui, dessiné comme une courbe qui monte : DUT MMI à l'IUT de Chambéry en 2021, Bachelor Développeur Web à MyDigitalSchool en 2022, Master Lead Développeur Full Stack à l'IIM Digital School en 2025, puis SynBird depuis 2025.</desc>
 <style>
   .encre { fill: ${c.encre} }
@@ -305,8 +304,8 @@ function dessin(theme) {
 </style>
 <clipPath id="relief"><path d="${masse}"/></clipPath>
 ${nom}
-${SOUS_TITRE.map((ligne, i) => trace(ligne, { x: 1, y: 180 + i * 26, taille: 21, wght: 450, wdth: 100 }, 'discret fin')).join('\n')}
-${trace(SOUS_TITRE_COURT, { x: 1, y: 190, taille: 31, wght: 450, wdth: 92 }, 'discret gros')}
+${trace(SOUS_TITRE, { x: 1, y: 180, taille: 21, wght: 450, wdth: 100 }, 'discret fin')}
+${trace(SOUS_TITRE, { x: 1, y: 190, taille: 31, wght: 450, wdth: 92 }, 'discret gros')}
 <g clip-path="url(#relief)">${bandes}</g>
 <path class="route" pathLength="1" d="${chemin(parcouru)}"/>
 <path class="suite" d="${chemin(suite)}"/>

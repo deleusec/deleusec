@@ -4,9 +4,9 @@
   <img src="https://raw.githubusercontent.com/deleusec/deleusec/HEAD/assets/profil-light.svg" width="100%" alt="Corentin Deleuse, développeur React / TypeScript avec une expérience full-stack. Mon parcours de 2019 à aujourd'hui : DUT MMI à l'IUT de Chambéry en 2021, Bachelor Développeur Web à MyDigitalSchool en 2022, Master Lead Développeur Full Stack à l'IIM Digital School en 2025, puis SynBird depuis 2025.">
 </picture>
 
-Développeur web. En ce moment, je fais surtout du React et du TypeScript chez [SynBird](https://www.synbird.com), à Chambéry : des tableaux de bord, des formulaires et des parcours accessibles, pour une suite de logiciels qui facilite la relation entre les collectivités et leurs usagers.
+Développeur web spécialisé en React et TypeScript. Chez [SynBird](https://www.synbird.com), à Chambéry, je développe les interfaces d'une suite SaaS qui facilite la relation entre les collectivités et leurs usagers : tableaux de bord, formulaires et parcours accessibles (RGAA).
 
-J'ai aussi une expérience full-stack : des API avec Laravel et Express.js, des bases PostgreSQL, du Docker, et une application mobile en Flutter. J'aime construire des outils utiles et fiables, avec une interface soignée et un code que l'équipe peut maintenir.
+Mon expérience est full-stack. J'ai développé des API avec Laravel et Express.js, je travaille avec PostgreSQL et Docker, et j'ai conçu et mis en ligne une application mobile en Flutter. Attaché à la qualité du code et au travail en équipe, je construis des outils fiables, accessibles et simples à utiliser.
 
 ## Projets
 

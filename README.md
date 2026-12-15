@@ -1,33 +1,31 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/deleusec/deleusec/HEAD/assets/profil-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/deleusec/deleusec/HEAD/assets/profil-light.svg">
-  <img src="https://raw.githubusercontent.com/deleusec/deleusec/HEAD/assets/profil-light.svg" width="100%" alt="Corentin Deleuse, développeur full stack en Savoie. Mon parcours dessiné comme le profil d'une étape de montagne : la route part de l'IUT de Chambéry en 2019, passe trois cols de plus en plus hauts (DUT MMI en 2021, Bachelor développeur web en 2022, Mastère développeur full stack en 2025) et continue de monter chez Synbird aujourd'hui.">
+  <img src="https://raw.githubusercontent.com/deleusec/deleusec/HEAD/assets/profil-light.svg" width="100%" alt="Corentin Deleuse, développeur React / TypeScript. Mon parcours de 2019 à aujourd'hui : DUT MMI à l'IUT de Chambéry en 2021, Bachelor Développeur Web à MyDigitalSchool en 2022, Master Lead Développeur Full Stack à l'IIM Digital School en 2025, puis SynBird depuis 2025.">
 </picture>
 
-Ce dessin, c'est mon profil, au sens où on l'entend pour une étape de montagne. La route part de Chambéry en 2019 et franchit un col par diplôme. Chaque bande de couleur vaut une année d'études.
+Développeur web spécialisé en React et TypeScript. Je travaille chez [SynBird](https://www.synbird.com), à Chambéry, sur une suite de logiciels qui facilite la relation entre les collectivités et leurs usagers. J'y développe des tableaux de bord, des formulaires et des parcours accessibles.
 
-Aujourd'hui, je suis développeur full stack chez [Synbird](https://www.synbird.com), en Savoie. J'aime autant dessiner une interface que la coder. Et quand je ferme l'ordinateur, c'est souvent pour aller à la salle.
+J'aime construire des outils utiles et fiables, avec une interface soignée et un code que l'équipe peut maintenir.
 
-## Repster, mon projet du moment
+## Repster
 
 <img src="assets/repster.svg" alt="Logo de Repster" width="64" align="right">
 
-[Repster](https://www.repster-app.com) est un carnet de bord de musculation. Tu composes ton programme, tu lances ta séance, et l'app te guide série après série. Je l'ai fait parce que je voulais un carnet rapide à remplir entre deux séries, sans fil social ni publicité.
+[Repster](https://www.repster-app.com) est une application de suivi de musculation, en ligne sur le web et sur mobile. C'est mon projet personnel : je l'ai conçu, dessiné et développé seul, avec Flutter, Supabase et Claude Code.
 
-Je l'ai dessiné et codé de bout en bout : une seule base de code Flutter pour le web, Android et iOS, avec Supabase derrière. Sa direction artistique tient en une règle, du noir et une seule couleur. Le rose de la route, sur le dessin, vient de là.
+Le [code est ouvert](https://github.com/deleusec/repster-app). Son README détaille la [direction artistique](https://github.com/deleusec/repster-app#direction-artistique) et l'architecture.
 
-Tu peux [ouvrir l'app](https://www.repster-app.com), [lire le code](https://github.com/deleusec/repster-app) ou [voir la direction artistique](https://github.com/deleusec/repster-app#direction-artistique).
+## Autres projets
 
-## Les étapes d'avant
+- **[Floway](https://github.com/deleusec/floway-front)**, 2025. Application mobile de running sociale, où des amis envoient des messages vocaux pendant la course. Projet d'équipe, avec React Native (Expo) et Symfony.
+- **[Aquaventure](https://github.com/deleusec/aquaventure-next)**, 2025. Site de réservation pour un parc d'activités, fait à deux avec Next.js et Prisma.
+- **[DevLab Châtenay-Malabry](https://github.com/deleusec/cm-devlab-frontend)**, 2024. Tableau de bord pour anticiper l'usure professionnelle des agents de la ville. React et MUI.
+- **[Spheriim](https://github.com/deleusec/spheriim-frontend)**, 2024. Site pour les étudiants et leurs enseignants, avec un profil par étudiant. Projet d'équipe, avec Next.js, Supabase et Tailwind.
+- **[Mookie](https://github.com/deleusec/mookie-app)**, 2022. Application de cuisine pour les enfants, en React Native.
 
-- **[Floway](https://github.com/deleusec/floway-front)**, 2025. Une appli de course à pied où tes amis t'envoient des messages vocaux pendant ta sortie. Projet d'équipe, avec React Native et Expo.
-- **[Aquaventure](https://github.com/deleusec/aquaventure-next)**, 2025. Un site de réservation pour un parc d'activités, fait à deux avec Next.js et Prisma.
-- **[DevLab Châtenay-Malabry](https://github.com/deleusec/cm-devlab-frontend)**, 2024. Un tableau de bord pour repérer l'usure professionnelle des agents de la ville et les orienter vers une formation. Fait avec React et MUI.
-- **[Spheriim](https://github.com/deleusec/spheriim-frontend)**, 2024. Un site pour les étudiants et leurs enseignants, avec un profil par étudiant. Projet d'équipe, avec Next.js, Supabase et Tailwind.
-- **[Mookie](https://github.com/deleusec/mookie-app)**, 2022. Une appli de cuisine pour les enfants, en React Native.
+## Compétences
 
-## Dans mon sac
+TypeScript, React, Vue.js, Express.js, Laravel, PostgreSQL, Docker et AWS. Flutter et Dart pour le mobile.
 
-Flutter et Dart pour le mobile. TypeScript avec React, Next.js ou Vue pour le web. Supabase et Postgres pour les données. Figma pour dessiner avant de coder.
-
-<sub>Le dessin du haut est un SVG généré par <a href="scripts/build.mjs">un petit script</a>. La typographie est Archivo.</sub>
+Certifié AWS Cloud Practitioner et Professional Scrum Master (PSM I). Formé à Claude Code, que j'utilise au quotidien.

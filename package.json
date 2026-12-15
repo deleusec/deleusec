@@ -2,7 +2,7 @@
   "name": "deleusec-profile",
   "private": true,
   "type": "module",
-  "description": "Génère le dessin du profil d'étape affiché sur ma page GitHub.",
+  "description": "Génère le dessin de mon parcours affiché sur ma page GitHub.",
   "scripts": {
     "build": "node scripts/build.mjs"
   },

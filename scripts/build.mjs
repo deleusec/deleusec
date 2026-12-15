@@ -1,6 +1,6 @@
-// Génère le dessin du haut de page : mon parcours tracé comme le profil d'une
-// étape de montagne. Deux fichiers sortent, un pour le thème sombre de GitHub
-// et un pour le thème clair.
+// Génère le dessin du haut de page : mon parcours de 2019 à aujourd'hui.
+// Deux fichiers sortent, un pour le thème sombre de GitHub et un pour le
+// thème clair.
 //
 //   npm install
 //   npm run build
@@ -21,23 +21,23 @@ const font = fontkit.openSync(join(root, 'scripts/fonts/Archivo.ttf'));
 // ---------------------------------------------------------------------------
 
 const NOM = ['Corentin', 'Deleuse'];
-const SOUS_TITRE = 'Développeur full stack, en Savoie';
+const SOUS_TITRE = 'Développeur React / TypeScript';
 
 const DEPART = 2019.67; // septembre 2019, l'entrée à l'IUT
 // Aujourd'hui avance tout seul : il suffit de régénérer le dessin.
 const maintenant = new Date();
 const AUJOURDHUI = maintenant.getFullYear() + (maintenant.getMonth() + maintenant.getDate() / 31) / 12;
 
-// Chaque col est un diplôme. Sa hauteur est le niveau d'études : bac+2, +3, +5.
-const COLS = [
+// Chaque sommet est un diplôme. Sa hauteur est le niveau d'études : bac+2, +3, +5.
+const DIPLOMES = [
   { quand: 2021.5, niveau: 2, nom: 'DUT MMI', lieu: 'IUT de Chambéry, 2021', court: 'DUT MMI' },
-  { quand: 2022.5, niveau: 3, nom: 'Bachelor développeur web', lieu: 'MyDigitalSchool, 2022', court: 'Bachelor' },
-  { quand: 2025.5, niveau: 5, nom: 'Mastère développeur full stack', lieu: 'IIM, 2025', court: 'Mastère' },
+  { quand: 2022.5, niveau: 3, nom: 'Bachelor Développeur Web', lieu: 'MyDigitalSchool, 2022', court: 'Bachelor' },
+  { quand: 2025.5, niveau: 5, nom: 'Master Lead Développeur Full Stack', lieu: 'IIM Digital School, 2025', court: 'Master' },
 ];
-const ICI = { niveau: 6.45, nom: 'Synbird', lieu: 'aujourd’hui', court: 'Synbird' };
+const ICI = { niveau: 6.45, nom: 'SynBird', lieu: 'depuis 2025', court: 'SynBird' };
 
-// Le relief entre les cols. Seuls les sommets ont une valeur réelle, les
-// creux servent à donner sa forme à la montagne.
+// La forme de la courbe entre les sommets. Seuls les sommets ont une valeur
+// réelle, les creux ne servent qu'au dessin.
 const RELIEF = [
   [DEPART, 0.3],
   [2021.5, 2],
@@ -53,9 +53,8 @@ const RELIEF = [
 ];
 
 // ---------------------------------------------------------------------------
-// Les couleurs. Le bleu vient de l'heure bleue en montagne (et du fond de ma
-// photo de profil), le rose est celui de Repster. Une seule couleur vive : le
-// tracé de la route.
+// Les couleurs. Le bleu vient du fond de ma photo de profil, le rose est
+// celui de Repster. Une seule couleur vive : le tracé.
 // ---------------------------------------------------------------------------
 
 const THEMES = {
@@ -232,7 +231,7 @@ function dessin(theme) {
   }
 
   // Les repères : un trait, un point sur la route, un nom.
-  const reperes = COLS.map((col, i) => {
+  const reperes = DIPLOMES.map((col, i) => {
     const x = X(col.quand);
     const y = Y(col.niveau);
     const haut = y - [76, 92, 62][i];
@@ -245,7 +244,7 @@ function dessin(theme) {
       <g class="fin">
         ${trace(col.nom, { x: tx, y: haut + 15, taille: 20, wght: 650, wdth: 84, ancre }, 'encre')}
         ${trace(col.lieu, { x: tx, y: haut + 35, taille: 15, wght: 450, wdth: 88, ancre }, 'discret')}
-        ${trace(`alt. bac+${col.niveau}`, { x: tx, y: haut + 54, taille: 15, wght: 450, wdth: 88, ancre }, 'discret')}
+        ${trace(`Bac+${col.niveau}`, { x: tx, y: haut + 54, taille: 15, wght: 450, wdth: 88, ancre }, 'discret')}
       </g>
       <g class="gros">
         ${trace(col.court, { x: tx, y: haut + 22, taille: 30, wght: 650, wdth: 80, ancre }, 'encre')}
@@ -272,8 +271,8 @@ function dessin(theme) {
   ).join('');
 
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img" aria-labelledby="t d">
-<title id="t">Corentin Deleuse, développeur full stack chez Synbird, en Savoie</title>
-<desc id="d">Mon parcours dessiné comme le profil d'une étape de montagne. La route part de Chambéry en 2019, passe trois cols de plus en plus hauts (DUT MMI à l'IUT de Chambéry en 2021, Bachelor développeur web à MyDigitalSchool en 2022, Mastère développeur full stack à l'IIM en 2025) et continue de monter jusqu'à Synbird, aujourd'hui.</desc>
+<title id="t">Corentin Deleuse, développeur React / TypeScript</title>
+<desc id="d">Mon parcours de 2019 à aujourd'hui, dessiné comme une courbe qui monte : DUT MMI à l'IUT de Chambéry en 2021, Bachelor Développeur Web à MyDigitalSchool en 2022, Master Lead Développeur Full Stack à l'IIM Digital School en 2025, puis SynBird depuis 2025.</desc>
 <style>
   .encre { fill: ${c.encre} }
   .discret { fill: ${c.discret} }

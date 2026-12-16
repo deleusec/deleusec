@@ -7,6 +7,7 @@
 Développeur front-end chez [SynBird](https://www.synbird.com), à Chambéry, je contribue à faire évoluer une suite SaaS qui facilite la relation entre les collectivités et leurs usagers. J'y conçois et développe des interfaces métier en React et TypeScript, de la maquette à la mise en production, avec une exigence constante de qualité, de maintenabilité et d'accessibilité (RGAA).
 
 Full-stack de formation, j'interviens sur toute la chaîne applicative, des interfaces en React et Vue.js aux API en Laravel et Express.js, avec PostgreSQL pour les données et Docker pour les environnements.
+
 ## Projets
 
 - **[Repster](https://www.repster-app.com)** : application de suivi de musculation, en ligne sur le web et sur mobile. Projet personnel, dont le [code est ouvert](https://github.com/deleusec/repster-app).<br>Flutter, Dart, Riverpod, Supabase (PostgreSQL, Edge Functions), Vercel, Claude Code

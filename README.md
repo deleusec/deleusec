@@ -4,9 +4,9 @@
   <img src="https://raw.githubusercontent.com/deleusec/deleusec/HEAD/assets/profil-light.svg" width="100%" alt="Corentin Deleuse, développeur full-stack. Mon parcours de 2019 à aujourd'hui : DUT MMI à l'IUT de Chambéry en 2021, Bachelor Développeur Web à MyDigitalSchool en 2022, Master Lead Développeur Full Stack à l'IIM Digital School en 2025, puis SynBird depuis 2025.">
 </picture>
 
-Développeur front-end chez [SynBird](https://www.synbird.com), à Chambéry, je contribue à faire évoluer une suite SaaS qui facilite la relation entre les collectivités et leurs usagers. J'y développe en React et TypeScript des tableaux de bord, des formulaires et des parcours accessibles (RGAA).
+Développeur front-end chez [SynBird](https://www.synbird.com), à Chambéry, je contribue à faire évoluer une suite SaaS qui facilite la relation entre les collectivités et leurs usagers. J'y conçois et développe des interfaces métier en React et TypeScript, de la maquette à la mise en production, avec une exigence constante de qualité, de maintenabilité et d'accessibilité (RGAA).
 
-Au-delà du front-end, mon profil est full-stack. Titulaire d'un Master Lead Développeur Full Stack, j'ai travaillé avec Vue.js et développé des API fiables avec Laravel et Express.js, en m'appuyant sur PostgreSQL et Docker. J'ai également conçu, développé et mis en production Repster, une application web et mobile construite avec Flutter et Supabase. Attaché à la qualité du code et au travail en équipe, je construis des outils fiables, accessibles et simples à utiliser.
+Full-stack de formation, j'interviens sur toute la chaîne applicative, des interfaces en React et Vue.js aux API en Laravel et Express.js, avec PostgreSQL pour les données et Docker pour les environnements. Repster, mon application de suivi de musculation, en est l'illustration. Je l'ai conçue, développée et mise en production seul, sur le web et sur mobile, avec Flutter et Supabase.
 
 ## Projets
 

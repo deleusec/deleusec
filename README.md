@@ -8,8 +8,6 @@ Développeur front-end chez [SynBird](https://www.synbird.com), à Chambéry, je
 
 Full-stack de formation, j'interviens sur toute la chaîne applicative, des interfaces en React et Vue.js aux API en Laravel et Express.js, avec PostgreSQL pour les données et Docker pour les environnements. Claude Code est au cœur de ma façon de travailler, avec mes propres commandes pour automatiser les tâches répétitives, de la prise en charge d'un ticket au traitement des retours de relecture.
 
-Je mesure la réussite de mon travail à l'usage. Un outil doit répondre au besoin, être soigné visuellement et rester agréable à utiliser au quotidien.
-
 ## Projets
 
 - **[SynBird](https://www.synbird.com)** : plateforme SaaS de gestion de la relation usager.<br>React (Vite.js), TypeScript, Zustand, React Query, styled-components, Zod, Nx, Docker
